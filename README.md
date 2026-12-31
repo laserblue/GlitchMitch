@@ -12,9 +12,9 @@ There will also be a connection in the Conference room to an automated mentor an
 >"We need to stop building courses and provide an over the shoulder autonomous entity that knows what you are working on and can offer help. That help would range from just-in-time advice, to just-in-time practice in a new environment, to more prolonged course-like material when there is something complex to learn how to do. This is what important AI would look like. We should not have courses that provide information. We should have courses that provide experiences. And we need to provide mentors and peers with whom to have conversations. Those mentors should be people until we can build good AI mentors." \-Roger Schank
 [Education Outrage, Wednesday, March 30, 2016, Pragmatic Learning: It's not "fun"](https://educationoutrage.blogspot.ca/2016/03/pragmatic-learning-its-not-fun.html)
 
-[Homepage of Dr. Roger Schank, PhD](https://www.rogerschank.com)
+~~ [Homepage of Dr. Roger Schank, PhD](https://www.rogerschank.com) ~~
 
-[Flight of the Navigator movie clip](https://youtu.be/kzWhPanS8mU)
+~~ [Flight of the Navigator movie clip](https://youtu.be/kzWhPanS8mU) ~~
 
 
 Socratic Arts Goal-Based Scenario Authoring Tool
